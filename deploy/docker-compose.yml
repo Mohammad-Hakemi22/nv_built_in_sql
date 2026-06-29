@@ -1,0 +1,44 @@
+services:
+  frigate:
+    container_name: frigate
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        TARGETARCH: amd64
+    image: frigate:latest-tensorrt
+    restart: unless-stopped
+    stop_grace_period: 30s
+    shm_size: "512mb"
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+    volumes:
+      - ./config:/config
+      - /path/to/storage:/media/frigate
+      - /etc/localtime:/etc/localtime:ro
+      - type: tmpfs
+        target: /tmp/cache
+        tmpfs:
+          size: 1000000000
+    ports:
+      - "8971:8971"
+      - "8554:8554"
+      - "8555:8555/tcp"
+      - "8555:8555/udp"
+      - "1984:1984"
+    environment:
+      YOLO_MODELS: "yolov8n"
+      FRIGATE_RTSP_PASSWORD: "password"
+
+  mqtt:
+    container_name: mqtt
+    image: eclipse-mosquitto:2.0
+    restart: unless-stopped
+    command: mosquitto -c /mosquitto-no-auth.conf
+    ports:
+      - "1883:1883"

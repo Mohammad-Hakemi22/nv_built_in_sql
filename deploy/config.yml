@@ -1,0 +1,51 @@
+mqtt:
+  enabled: true
+  host: mqtt
+  port: 1883
+  topic_prefix: frigate
+  client_id: frigate
+
+# Use ONNX detector with CUDA GPU acceleration
+detectors:
+  onnx:
+    type: onnx
+    # device: AUTO  # AUTO will use CUDA GPU on the tensorrt image
+
+model:
+  path: /config/model_cache/tensorrt/yolov8n.onnx
+  input_tensor: nhwc
+  input_pixel_format: bgr
+  width: 320
+  height: 320
+
+ffmpeg:
+  hwaccel_args: preset-nvidia-h264
+
+cameras:
+  your_camera:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://user:password@camera_ip:554/stream
+          roles:
+            - detect
+            - record
+    detect:
+      enabled: true
+      width: 1280
+      height: 720
+    record:
+      enabled: true
+    snapshots:
+      enabled: true
+      timestamp: true
+      bounding_box: true
+
+go2rtc:
+  streams:
+    your_camera:
+      - rtsp://user:password@camera_ip:554/stream
+
+birdseye:
+  enabled: true
+  mode: continuous

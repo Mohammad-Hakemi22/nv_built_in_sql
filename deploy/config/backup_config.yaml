@@ -1,0 +1,637 @@
+mqtt:
+  enabled: true 
+  host: mqtt
+  port: 1883
+  topic_prefix: frigate
+  client_id: frigate
+  user: ""
+  password: ""
+
+# detectors:
+#   onnx:
+#     type: onnx
+#
+# model:
+#   path: /config/model_cache/tensorrt/yolov8n.onnx
+#   model_type: yolo-generic
+#   labelmap_path: /labelmap/coco-80.txt
+#   input_tensor: nhwc
+#   input_pixel_format: bgr
+#   width: 320
+#   height: 320
+#
+# ffmpeg:
+#   hwaccel_args: preset-nvidia-h264
+
+cameras:
+  cam01:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam01
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam02:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam02
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam03:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam03
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam04:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam04
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam05:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam05
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam06:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam06
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam07:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam07
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam08:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam08
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam09:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam09
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam10:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam10
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam11:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam11
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam12:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam12
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam13:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam13
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam14:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam14
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam15:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam15
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam16:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam16
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam17:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam17
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam18:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam18
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam19:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam19
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam20:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam20
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam21:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam21
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam22:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam22
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam23:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam23
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam24:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam24
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam25:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam25
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam26:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam26
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam27:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam27
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam28:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam28
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam29:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam29
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam30:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam30
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam31:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam31
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam32:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam32
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam33:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam33
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam34:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam34
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam35:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam35
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam36:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam36
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam37:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam37
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam38:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam38
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+  cam39:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/cam39
+          roles:
+            - detect
+    detect:
+      enabled: false
+      width: 1280
+      height: 720
+    record:
+      enabled: false
+
+birdseye:
+  enabled: true
+  mode: continuous
+
+go2rtc:
+  ffmpeg:
+    file: "-re -stream_loop -1 -i {input}"
+  streams:
+    cam01:
+      - http://view.dikemes.edu.gr/mjpg/video.mjpg
+    cam02:
+      - http://mbr-cam.dyndns.org:8088/mjpg/video.mjpg
+    cam03:
+      - https://ipcam-1.byrd.osu.edu/mjpg/video.mjpg
+    cam04:
+      - http://hoybakken.dyndns.org:9876/mjpg/video.mjpg
+    cam05:
+      - http://casamellow.dyndns.org/mjpg/video.mjpg
+    cam06:
+      - http://kamera.mikulov.cz:8888/mjpg/video.mjpg
+    cam07:
+      - http://holmen.tplinkdns.com/mjpg/video.mjpg
+    cam08:
+      - http://lafarge.sarl2e.fr:3100/mjpg/video.mjpg
+    cam09:
+      - http://camera.sissiboo.com:86/mjpg/video.mjpg
+    cam10:
+      - http://eyc.synology.me:10001/mjpg/video.mjpg
+    cam11:
+      - http://renzo.dyndns.tv/mjpg/video.mjpg
+    cam12:
+      - http://46.14.58.189/mjpg/video.mjpg
+    cam13:
+      - http://81.167.114.67:84/mjpg/video.mjpg
+    cam14:
+      - http://82.134.72.194/mjpg/video.mjpg
+    cam15:
+      - http://78.186.26.188/mjpg/1/video.mjpg
+    cam16:
+      - http://37.128.212.84/mjpg/video.mjpg
+    cam17:
+      - http://62.214.4.38/mjpg/video.mjpg
+    cam18:
+      - http://207.194.15.97/mjpg/video.mjpg
+    cam19:
+      - http://212.170.100.189/mjpg/video.mjpg
+    cam20:
+      - http://70.63.123.20/mjpg/1/video.mjpg
+    cam21:
+      - http://78.31.82.246/mjpg/video.mjpg
+    cam22:
+      - http://104.243.223.162:8082/mjpg/video.mjpg
+    cam23:
+      - http://109.109.87.147/mjpg/video.mjpg
+    cam24:
+      - http://89.106.109.144:12060/mjpg/video.mjpg
+    cam25:
+      - http://83.136.176.101:10013/mjpg/video.mjpg
+    cam26:
+      - http://212.67.231.233/mjpg/video.mjpg
+    cam27:
+      - http://96.91.10.219/mjpg/1/video.mjpg
+    cam28:
+      - http://63.142.190.238:6120/mjpg/video.mjpg
+    cam29:
+      - http://213.236.250.78/mjpg/video.mjpg
+    cam30:
+      - http://204.106.237.68:88/mjpg/1/video.mjpg
+    cam31:
+      - http://80.14.201.251:8010/mjpg/video.mjpg
+    cam32:
+      - http://109.236.111.203/mjpg/video.mjpg
+    cam33:
+      - http://87.224.70.147:1884/mjpg/video.mjpg
+    cam34:
+      - http://193.90.139.222:33445/mjpg/video.mjpg
+    cam35:
+      - http://220.233.144.165:8888/mjpg/video.mjpg
+    cam36:
+      - http://193.214.75.118/mjpg/video.mjpg
+    cam37:
+      - http://212.67.236.61/mjpg/video.mjpg
+    cam38:
+      - http://195.32.24.180:1024/mjpg/video.mjpg
+    cam39:
+      - http://109.247.15.178:6001/mjpg/video.mjpg
+
+version: 0.17-1
+
+semantic_search:
+  enabled: false
+  model_size: small
+
+face_recognition:
+  enabled: true
+  model_size: small
+
+lpr:
+  enabled: false
+
+classification:
+  bird:
+    enabled: false
